@@ -1,0 +1,26 @@
+.ullinav-item1{
+    display: flex;
+    gap: 20px;
+}
+.navbar-nav .nav-link:hover {
+  color: black; 
+}
+
+
+@media (max-width: 575.98px) { .navbar{
+  width: auto;
+  height: auto;
+}
+.collapse{
+  margin-bottom: 15px;
+}
+.container{
+  font-size: 14px;
+}
+.footer{
+  padding: 10px;
+}
+ }
+
+
+

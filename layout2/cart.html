@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-warning .navbar-nav .nav-link:hover  style=" width: 200px;>
+        <div class="container-fluid">
+            <a class="navbar-brand .fs-1 text text-white p-5  " href="#"><strong>LUXE</strong></a>
+
+
+            <form class="d-flex mx-auto">
+                <div class="input-group">
+                    <input type="search" class="form-control form-control-sm" placeholder="Search your bags"
+                        aria-label="Search">
+                </div>
+            </form>
+
+
+            <div class="collapse navbar-collapse" id="navbarNav ">
+                <ul class="navbar-nav   me-auto mb-2 mb-lg-0 d-flex gap-0 column-gap-5">
+                    <li class="nav-item ">
+                        <a class="nav-link text-dark " href="navbar.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="shop.html">Shop</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="about us.html">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white " href="ourproduct.html">Our Product</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="contact.html">Contact Us</a>
+                    </li>
+                </ul>
+                    <i class="bi bi-person fs-4 ms-3 icon-btn" data-bs-toggle="modal" data-bs-target="#signinModal"></i>
+
+                    <!-- CART → OFFCANVAS -->
+                    <i class="bi bi-cart3 fs-4 ms-4 icon-btn" data-bs-toggle="offcanvas"
+                        data-bs-target="#cartPanel"></i>
+
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- ▬▬▬▬▬▬▬ SIGN IN MODAL ▬▬▬▬▬▬▬ -->
+    <div class="modal fade" id="signinModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content p-4">
+
+                <div class="d-flex justify-content-between align-items-center">
+                    <h4 class="fw-bold">Sing in</h4>
+                    <i class="bi bi-x-lg" data-bs-dismiss="modal"></i>
+                </div>
+
+                <input type="text" class="form-control mt-4" placeholder="Full name">
+                <input type="email" class="form-control mt-3" placeholder="Email">
+
+                <div class="form-check mt-3">
+                    <input class="form-check-input" type="checkbox">
+                    <label class="form-check-label">
+                        I understood the <a href="#">terms & policy</a>.
+                    </label>
+                </div>
+
+                <button class="btn btn-dark w-100 mt-3" disabled>Create Account</button>
+
+                <div class="text-center my-3">
+                    <span class="or-line"></span> OR <span class="or-line"></span>
+                </div>
+
+                <button class="btn border w-100 py-2">
+                    <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" width="20"
+                        class="me-2">
+                    Sign in with Google
+                </button>
+
+                <p class="text-center mt-4">Already have an account?
+                    <a href="#" class="text-danger">Log in</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+
+
+</body>
+
+</html>

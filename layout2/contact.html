@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-warning .navbar-nav .nav-link:hover  style=" width: 200px;>
+        <div class="container-fluid">
+            <a class="navbar-brand .fs-1 text text-white p-5  " href="#"><strong>LUXE</strong></a>
+
+
+            <form class="d-flex mx-auto">
+                <div class="input-group">
+                    <input type="search" class="form-control form-control-sm" placeholder="Search your bags"
+                        aria-label="Search">
+                </div>
+            </form>
+
+
+            <div class="collapse navbar-collapse" id="navbarNav ">
+                <ul class="navbar-nav   me-auto mb-2 mb-lg-0 d-flex gap-0 column-gap-5">
+                    <li class="nav-item ">
+                        <a class="nav-link text-dark " href="navbar.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="shop.html">Shop</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="about us.html">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white " href="ourproduct.html">Our Product</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="contact.html">Contact Us</a>
+                    </li>
+                    <li class="nav-item ">
+                        <a class="nav-link text-white  " href="useicon.html"><img
+                                src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAACVElEQVR4AeyWO0sdQRiGT26EpEsRQgghVSCQC6RJkxQhJBCSVCFJGVKHBHIlF8UL3vDe6A+wFBEE0U6s/AGiCHai2NiIjRaK+rzHM5513N1vd11QYeV9dr6Z+Wbn3ZnZ9ZwtnbC/wpC1IcUKFStkrYDVn+YMveFmDRUUE+avJIZeMu0ijEJ9BcULxE8hV1mGHjHbCNwEX7doGIO7kJssQz3MdBGidJmOFshNcYZuMMtjsPSaBBmjOLriDGlLksxwnqQ7kFbPwgbEGVoLGxDRth7RHtWsozBBp14SiqriDM2RtgqWVkiYh6TqJvE7SPqMvFLgiDO0Q1IfWNLTKtfKU38nlx/gJHPjrqIyzpD6m7hMQpT0SdAkUf3B9i4qv8BJDxKsl9stQ5tk6S36QjkLTlMEn+A9bIOvWhpkgKKsVq4/wamDIFinuifLkLI2uPTDfThT4QnlAGyBL02mldWEOiP6Tv0LJLUR/4FQWYbOMeoBfIAa0ARC8Tvq90A5FPu6tB+VSnqL/gfqWqlgPdC1F8YZ+kjKMkzDIDSDJhCKh6jPwBK8BaevBDofFAekVdODHGj0K1GGeknUllyjtHSdhGGQUYqytF3BM6QzVVfuMS5hhvT034xxYd3aSvd9Uf9vLu2gLdI5IrTlG3rIEHNZyYmSDOh/oOv/S6BDTJFMviHtf7KR4VkXaP4MmeUbepH5TtWBz6th+sg3dDX9LQ6NuH2oJUWDbyjux1jS215JmhiW5xtqJMknS53bZJNvSK9uHmRzwyjfEE3Hq8KQtf7FCp26FdoFAAD//9uCLpMAAAAGSURBVAMA2QdaSaclxxIAAAAASUVORK5CYII=" /></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="cart.html"><img
+                                src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAAB0UlEQVR4AeyWPS8EQRjHl0Qi8RF0GolGIvEV+ARqoaAVjUqQiEIhXgo0JEgkaJQkSjQKouAjEInWS7z9nnOzmZnb253Z270lWfn/Zmfvnue/f3Ozt9ca/LG/MlDSB1Ku0L9foW/+g2bywvUmIFTRe6idJLMQquhAEuREBoUdqIU3FMPMm6FV/SJ2IP29A05eIU9dY34OoeICSZijsDKfyYptGxdIandlyIlnfPfBUFKgM6qfIA+tY/oGhpICfVK9A1nrC8M1qFFSIGnI42OTvfko5jYugW5ouoMsZdzqurFLIKnfkiEjam513dc10J7e1OB8Ia7fNdADJqegdMFkLgVD9BxCXbkGEgN9c3fwgjwUfZHNTGt9+QQSM/n2Frdehh7IXD6BJIw831SIJSa+K0RLvHwCidOGDFUGOc54Qnm8fANdYrcMuck3kASZZOiHKfC902iJV5pA8pv7CttFKHwPkSHUJrN3uIcBiJJLjdHnskJGQ/VkhOMYtEE3RD2bXGpoNZU2UKdpE3RZ53LqUiN1BmkDHePyAUrbaqIdXWq08t9p2kC3tPfBNIzCONhyqbF7grSBxEguOM8kanV4uSKXmkqhGhoJpDwyPZaBkpbzBwAA//9+gAuRAAAABklEQVQDAEBMf0nzUdv6AAAAAElFTkSuQmCC" /></a>
+                    </li>
+                </ul>
+                <div class="d-flex p-5 text-dark">
+                    <i class="fab fa-instagram me-2"></i>
+                    <i class="fab fa-facebook"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div class="p-5 text-center bg-image" style="
+    background-image: url('Handbag/handbag.jpg');
+    height: 400px;background-size:cover;
+">
+        <div class="mask">
+            <div class="d-flex justify-content-center align-items-center h-100">
+                <div class="text-white">
+                    <h1 class="mb-3">Clean and Elegant Handbags,<br>
+                        chersing Designs!
+
+                    </h1>
+                    <h2 class="fs-5">We are her'e to find our perfect<br></h2>
+                    <p>Handbag.,Get in touch with our team style</p>
+                    <p> experts.</p>
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <section>
+        <h3 class="fs-5 text-center mt-4">Send us a Message we'd love to hear from you.send us a<br>
+            message and we'll respond as soon as possiable.</h3>
+    </section>
+    <section>
+        <div class="row  justify-content-start mt-5">
+            <div class="col-md-3 text-center border rounded p-3 m-2">
+                <i class="fas fa-map-marker-alt p-2 rounded text-white"></i>
+                <h5><img
+                        src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAAE9klEQVR4AexXXWgcVRQ+Z2c36U5iTEK1ULSIVZPsPkixWkWhpk12o1SoWrUqVpBa1AdBRIqWYBQpWuyDgkLqgw+CSlQQ06TJphKLWGoVrIbdbSwaJJT4W2qTnTXZ3TmeM8m9HcPM7E9f+uBwzpzv3HvPud/euX8bgovs+Z9QuQ9S0wilR5pas6PmrkzKHMqkGiYzKXN2URmPmYOMd/5w8NKWcp171VdFKD22Yk1m1DyAoeIMIfRzwjsB6Dq2jYvKmGAL43fCdYWZzJj51vfD0SvYr1gqJpRORe9DCp0ChMc5ex1rOakHgqciYZzk0RSS5do79RURyqQadiPgAEdoIgTwFSE+R0Q3z0fqWkQB6RYA3A0Ax1mVmIQwmE6ZT6iCIFuWUDYVfZA/y6sqCQGdlI7jCeu2eHfu9Xgy//W6zrNnRWPd+WOxRG5fLGFtoBDewTHTrI4gwNuZlMmf2HF9X4GEJj6vX0uA77qiT4AduVU6dpV5wnhXbgRs2ACAP8Liw5zgg8nxS1Yuut7vQEJGydjHYfWsPEjwE4aMrnjPuTOOv/RKj5p9/MtJVPBSsWNiPdaMYdib2PmNVaSptFB6WYCf+hKaGGvs4KB7WB0JIWzv6Jr9y3GqeLVtzp9Ggp06hBdF0Cj5EjJs+15Xkk/bE9a32q8SdCStgxyi4sPFon0X+57iS4hXRo+KQCJZYcqtySLghyqQR0znVmXK+hJCAL2hLRThSxUg88StiHi7qhPsrhOs6oDoC42RrtF4GfAlxO0uY3UkPJf/3QH8QoQX3cqzfSMXLwltdNcJXqqAQiHys8JAcLXGy0AQIUO1NepXLq40VVCDjYaMkivMN18QoTM6Qd38aoWJ4CW3AuAR0A8ecdcJVlULdQt6CnDZn6yeEkBIb2hgG6W1KjqetPrcykeHnhuC3XWCVRyQfa3GAFkX/g/0JURgq2XK0wS2wgU+vLLu1ikIvtF4GfAlhKHQiG6LsC09APpg1eUVgqlxWMFN9b6GBg2x7ym+hKzmnMwNteW3QLP5mGeGCgrzC9EnuZncmdjAVPvm/DEBXupLaP16KBDAmyoIAXq9RknmCZ/uKCpYtVd2+ihEAfEF5bPdj8gLn4GX+BKSxkWy3mCrVttqbDF72a9K5uYa5OqiTvhfrFbrQFCCQELXJyHHo7RHJyDYkx6J3qT9MiA92riJgJ5WzRDpWRl55XvZQEISEOu2+vlzqVWBGMKPJw43rJK6IM0eWnEVoq3PL2473NGd/4RtoJQlJN8byX6As5xjFbnSsGnImRvieeip4dYmMkLDXKWOn9NGxHiU/bJSlpBkaE/+M8W77nbG/AX5DXDDbM4c4DIePMfXL74XGIXw/GdcIPcpNjBPgFvaOmd9d2dppLQiQtKYV9AhAHwe1MN/d7KHG/YrV6wQzDZH+cpL+sBFpIfjidwJqa9EKyGk8/AF/jU+Ht7XBUTPpMfM/vFxCMvmx//D+N6Ej5yvh95K5o1uz6AqQtweYn/ndyDgR4JF+UjYtapgHrcK0e8QYJuUiTLeG0tarwiuRqsmhPdD6ddI7iECGHR1tA4B25WPAHs7Etb57UJVVGCrJiQ5OzuhGDtqbZWOxXfpHADuqJUM8FMTIY4D7ANbOl76Q/gHl00bZNzI8+w9xjVLzYRUj/KHMJawLmdd05acPanKa7UXTKjWjv3iLjpC/wIAAP//J8SP/wAAAAZJREFUAwDg9rdYH2DEjQAAAABJRU5ErkJggg==" />
+                    Visit Our Store</h5>
+                <p>123 Fashion Avenue<br>Chennai, NY 10001<br>United States</p>
+            </div>
+            <div class="col-md-4 text-center border rounded p-3 m-2">
+                <i class="fas fa-envelope p-2 rounded text-white"></i>
+                <h5><img
+                        src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAAC3klEQVR4AexWPWhTURQ+N7XUvlBwaK2CS4cOuSJxEARFochLbEFnEXRyUxcHxfoziGJBuqmT4CAOuhVEaCqKTgFdIuRndZC0uHRoXiwJOZ7vkft8L+Qlr03jDySc791zv3vOd7/c9/JIjP6xz8BQtxsyOKH/+4SYSRUy1h3BqoD7jNXCinWr9cQCz1DxXXxRCu4JJgX9jkliui9fGvt5ewUMEfMFb+XPJZf8WwUNEY2bRWfTieuUo/oBaJt9ZNwv8KLVkLdgjVhfSsu7pzxihxJoQjtMLtSQNCQaMZXLZ6yzku9IQAuaIpYQtI1OhohYjSmipXwmvsivaaitQgQSvdCAFjQ7tYQaYuKSaVTE1wp7rI/5D/F9hos6oge90DA9fm3DmTHUUJ2rR0jRG1Mo3+64qvHX4vLoMcN1G1GLHvR6taLpantEMAk1lExTRdvOGcVqXloaAsQEK/WpkInfwKQTUINaqZkQIBpKqZvQhDaIdgg1ZIoT6cpD5pgt83UBQp4lXihkrLelpfExEH6Aw5o8gAvCS61cidahkbAr4Fwi7NLVEBoPpjfe01DjsBx9DvMmZhujTq64Ej/UnBNycDKfFbjh9kivq+EynS+RDEFCn/r5bVfdOUpKvcK8iSlm/ixGzgPIhfe9u/gFetArfKSIbAhq03O0qe3KOaX4qsxrAsSIGHkJyGREgKgR02Wdql5ED4io2JIhI5qwq49J8UmZ/xC0RhlrOu08bV2IMt+WIQhru5qlBiUlzwpMZIfrsaS7Zpgtjts2hH30aae8NuycaN7CK8in5zbanRrKI6EnQ9hhZobquIU65TxBDq4X9Gyol83b9Q4MtTsVP9d6QmtmUV7/ff2Tb/aRsSzwImBIXm7PvZXfSb+zZ/4NAoZ0qjpPim5LQU8/XemPEt+J1XWdcu76iwOGlCLWtvNAivYK+vIH36d7QKcrj/xmkAcMgfjbGBjqdgcGJ9TthH4BAAD//09KhVMAAAAGSURBVAMAQAarWAG48wUAAAAASUVORK5CYII=" />Email
+                    Us</h5>
+                <p>hello@luxehandbags.com<br>support@luxehandbags.com</p>
+            </div>
+            <div class="col-md-4 text-center border rounded p-3 m-2">
+                <i class="fas fa-phone  p-2 rounded text-white"></i>
+                <h5> <img
+                        src="data:image/png;base64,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" />Call
+                    Us</h5>
+                <p>+9352678425<br>+8652489355</p>
+            </div>
+        </div>
+        </div>
+    </section>
+    <section>
+        <div class="container mt-5">
+            <form>
+                <div class="row mb-3">
+                    <div class="col">
+                        <input type="text" class="form-control " placeholder="First Name">
+                    </div>
+                    <div class="col">
+                        <input type="text" class="form-control" placeholder="Last Name">
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <input type="email" class="form-control" placeholder="Email Address">
+                </div>
+                <div class="mb-3">
+                    <textarea class="form-control" rows="3" placeholder="Message"></textarea>
+                </div>
+                <button type="button" class="btn btn-warning">Send Message</button>
+            </form>
+        </div>
+    </section>
+    <section>
+        <div class="card mb-3" style="max-width: 1240px;">
+            <div class="row g-0">
+                <div class="col-md-4">
+                    <img src="Handbag/brown.jpg" class="img-fluid rounded-start" alt="...">
+                </div>
+                <div class="col-md-8 mb-5">
+                    <div class="card-body mb-5">
+                        <h5 class="card-title text-center mb-5 fs-1">Get Special offers,</h5>
+                        <p class="card-text text-center mb-3 fs-2">Subscribing to out bags.</p>
+                        <form>
+                            <div class="input-group mb-3">
+                                <input type="email" class="form-control" placeholder="Enter your email"
+                                    aria-label="Enter your email" aria-describedby="button-addon2">
+                                <button class="btn btn-warning" type="button" id="button-addon2">Subscribe</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <footer class="bg-dark text-white pt-5 pb-3">
+            <div class="container">
+                <div class="row">
+
+                    <div class="col-md-4 mb-4">
+                        <h4 class="text-warning">LUXE</h4>
+                        <p class="text-white">Discover our curated collection of handcrafted luxury handbags, where
+                            Italian craftsmanship meets contemporary design.</p>
+                        <div class="social-icons d-flex g-col-4">
+
+                            <a href="#" aria-label="Facebook"><img
+                                    src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAAFdUlEQVR4AexWW2wUVRj+z+xuu+xuu9M2pbVR44MEIRpviai8CNoLiSYkJBhvhAeM8V7jm8ZSbIwmPoiC8QGiRogG8UUTlYKKT9ZLFBWNFXkzaQvbdne7zLal3Tl+/5kzy3Rnhk4KD5IwmW++/z+Xf775z20M+p9dlwUtNiCXboZKk5PXnykWH7GKxZesfL4/EtCW+3DfxTLj1i+aoXKx+IBVKPxjGMZxIeUHJOXLJMT2SEBb7sN9zxQKJ8qFwmb3xWEcKsiyrCsg5LCU8kN0vha4oFsQrZBEBzimlct1hAULFURzc++hUydAyMp34EfBt6Sy2bq0aYooQNukEGIN8AwEDSMG352USOxlIwiBgpDaTWjcDRC+6oV0U9NaCNgLPobgc1weBWg7C1E/AruWZbM3os87AN8b9DvYXoBAQRDxGrcCf5wxzVfZXgpK+fw6YA8WwmeYi1sh7FnE+R3g+xV+1MInqFQqrUYjNWdiUr4Ne8k3JvNqQ4htGOr7EGQjMjYnhXgdNmd+ZXli4kq2vfAJilUqq9wGSdMcopArl8s1qKVfKAxiop4CxoBDXCbHxtLcDStsnFlBiNPMcaLvmRkykbiJ2QufIAzTct1gnL9I2wsIS/ieVF3dsFr6RF2o5D5t4G4uKyeTf2Go7kqZ5gHEeBDoRbb3o57qp6dHmRWkvFqx52F4bGVCUEYZRAUKuPhFWDFHMAwdXA37GwzDTvi72eYy4CoM1dHy1NRazJuPgDeTpvkV8dXWVmZiYEtpZPbCJwhfk9QNpjVXiYcJL9qnC8YhvitlmndnstnnsAKfZhvielA/CZC07f1yZCTFtgvERzeqsA87weyF4XWUbdsxxUSzmquUSiTuh+NMRCG2ZEzzCPwFN8QNIlOP6cJrrHR6k7a9xKK8ftX2CyJCPOJrnh81uEP7Q+ls9ktt+yhlmp+g8FeAMLHdPuy6UBlyHS8bXkfbrqBl2q8SKu5UjpQ/Kz7/4ydd7fTRjiZHkG3HtV+lIEE21+Ll9cw1QLEqcVk5IQ9nWKT0zRO0d+qoOhrkXkGCVB1WgBKmHP1AwTFlCnGr4vM/1nA1lAdl03mvYTiZ4oYaToV2ItBvus3t1tTUvdr2Ec4p/s3gs4vrnI9g6xzcoYogyDBUOrEk/WLj8fcRcwIgsu13sUF2KdvzwLm1AQGcQ1TK0flYzN0mVCtknuOqYYQdQZCU6jRHUNVJRdGPTCYzhn3mYe22YjgGkY2v8Vf4hpXP72KbpPwC9c0AYYgfamxsPHd8cOHoqLvPkSGlb2thtdzMi7x2spoXEPaZQxDbSUKMcAXs9VjavfCfYpvLgH9tKdc1NDUdhb3wNgx8h1OEj/Ntvn5BUqoXoUsLUurLEsopg2OgfPbsdcjGAPzDQA44BQyibEdqZmYVxHwL33fPJpN85qlyfAj3Ubb78AmqxGJ/60oxUygEbWqqurW1tYTjoi9tmt3AcqAd6EFZv2hvt1SjgMe8ENV9qWLb7ruqLX2CMObDqD0JkC3Ei8wXC8h4HFl5Xsc73dDS8qe2q+QTpGqE6FWMXwtM1n4EEtpfMiFGHf4a30IA9Q+E+bYTtu8OFIRz6nO0PAgQCbEdgYbw87UN4m5G4DhFvNC2Hn1vw1bwJJiz8bjuehzvUH+O2q9SoCCuTZXLW8HOfkLEu+4erKRfEHgO4mQUoO0MRP2Aib4bsdRvMfhgxTDWY58LOrwpVJDo6Chjkj6BpdmD9J5AoAu9T0LYRsTcjHk6HhYsVJDbAfvOYMY0V9q2fQPEbUGW+hB4RyQI0cd9uG/aNFdgBX7qxg1jI6yitryhufkPiNuHsR9A4P5IyGYHuA/3rY0X5kcWFBbgYpdfFrRYRv8DAAD//9yJxiYAAAAGSURBVAMAFBZXZ1eeSwwAAAAASUVORK5CYII=" /></a>
+                            <a href="#" aria-label="Instagram"><img
+                                    src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAAB0klEQVR4AeyXMUvDQBTH82oXm0Cu4FAKLu2gOPkhHBwFF1cHcXDwI1hXNwUXcXATwcWpg7Ozs4OLQkEQm1ITKJQ+X8IZkt71QptLrCXlveb6Xu/9f3m9pLmSMWevAijpB/kfHfru9bbdbreVpfsasm4JHSKIHUBsGwAnWbqv4WuNQwlA9IVN8rxM0JIB5QUj1ckKyEPDuDMQT0MHuCGCT3KlZQH0jOVyw2Jsz6xWW6Hb9j6tySclDSV1A70NAbYsy/qg2jOZXiDEY9u2v2Yi4ZN0Ao0qg8EjrxscsNOpeI6zS5d3cE+jS309SCjedAL1oFZzo1qead7S4r6ntRPc02i8Fs3LxjqBRoIA4oYQSwjoBJJJTV1/6gkyVZ2xdEAARyZjwH1lHIziTfLfPFD+nVxp6YCUpeNJRFyiyCq50nIDGvT7TSUJT+YGNERscE3lIR0Q4qXrOMhd+OOk+Ct5kKebYltJwpPpgHgRnYcCKKmbRYcWskNJJ6U1P/9rCEqlF62nrCgm0xI6tOy6D1TjMNy+RLcyijE9DZ7RvJgBwPnEOoZxwLVicwQgqNc9k7GrcPsS3cooxrTtEYAqtn0xsQ5j175WjIY+CEAU+1MrgJLa/wMAAP//lmIriAAAAAZJREFUAwBxUBRYQkOMtAAAAABJRU5ErkJggg==" /></a>
+                            <a href="#" aria-label="Twitter"><img
+                                    src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAADqElEQVR4AexWT0gUURh/b3aNdXR3Z90CCfRQhBXapdAiOkQdQiSimxbVQSoqMKKbkSB26pBokN2LJDLqoOGpIEQPFRUaGVmJ1sHCnZl1dldp5/Ub3bHdfTM7Y7uBhx2+b7437/2+7/3me38Fss6eIiGnASlmqJihhKJs0yKRXk2WX0E16NiConQvzM/XpWeHMeaNRqM70+uMMjeHFEWpiEUix43GtSo6b08yNkEovQTf3VAR2kAZa6OC8B7EWkBsF+K3aYryAaSSaM8QjlCJrp9mlD7UIpGjGUiHD3R2EpAuaAnUUkDsPoi9Q/xuSsgjv9//xUhAOpgjBPA+ADz4y8eaqjah7Ciqqm5EZ72OwBQAZJ6jWBNTlJFAPL6I8qpwhEDEl2r1EF1/GpPlm2xmpjRVZ2m8un4IDRLUlTBCDgJ4wENIM62s1FBeFZ4QY2OrrYQIcL4a8/s/xjCvMOY8fgW8Z8W4fk8JjNX7JGmKZD1cBwCOZGGMz2oM5UBMVWcwcbsSsrzVqDQVpENm2Y0Fvq80FPpmheUI+STpJSFkAMoLY5tR2Y6l8RnE5qCjyNw91NVCXQslRCY2D0cIy/HwEmOtcDImno3bcvUmvPcicydgG6DuhdIfdmCOEIi0bqD0J9JabeeUbz3T9e92MawIfQXYC82YJ/gulGhlkjRuF4wjpDP2AGAkCO//I8OUUkxD6+AcofJQ6C1hzNhxrT3yrx3KFYIjZIDLQqHrsGehKrSQIouJRH+ugJaElh0onUWmTmHsjCFcrsr7xVhv9s6cHdOeEGNzhNInlJDmbKd//NaSHk+Pk68tIayE13C+Ay2IYCK3BgKBX07BbAkZjmIweBEb3y2jnKf2IVbOuWPGz0kIf8XKg8ErGLp6HKw9IGccK6avO8vYIMhcdgcmJCchM4gYCLyhgvAJdx7uymlirCwWRL8oScfwYxl3HiusWSeYhWyLjHhxqm+J4doRV5QJrLjbwIShbgRcyI2yYLAFZH67cTAxGYRwsDYuyPILnOLTuM0tYjudwjANIHqN6eDCTiOb+7EoroEMXF14pEEyCOGPhnRBOIc5Y5z08RTOrRlHFjvFaHQHhnjUrVM2LoOQ0YilOQliZzARK5CdIyDXgY4GYScIIfPQRUrIJOwzqLEtnKfJZBUyUocdvoNWVa31RxDmr3CEzCakewkrbBjkOtFRE2wtOg1DfaIkbYdthF6A3hXD4VnTL18r5Bug0P5FQk4ZLWbIKUN/AAAA//9ISwe5AAAABklEQVQDACnqPljrWBwXAAAAAElFTkSuQmCC" /></a>
+                            <a href="#" aria-label="LinkedIn"><img
+                                    src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAACeklEQVR4AeyXv2/TQBTH3zuEBI5ofGSrxIAqdiZW2g11AvE3VEiMSKAuQAoDEgyVQAgJ8T8AU0fSkQHBCmJiA5XWqZq06g+/ft3W9jm++KLUTlsp0Xu+u3fv3vvk2RdfFJ2yzxjIdUPORoU22u1bnbW1ZpUa5bBVK1chQNxmkSViflqlRjmiXL1QOSA4XIeOSnK5bECjgrHmGQRohYlekcidg5bovzVSSUY3kMhbz/cf1bT+FLUAe1dSbmsYZbUaxpBo2RiSMLfMcdl9JxAcZsyk2B3T5rjsPvI5QjLf7wbBi2iLon1JGDtWHGvaDUTUEKJ5gHxE+xDZLkMrEycQIJbxIC/EykRfEhqR57Ed7Zsj+x/AN6GzocgMbvED2P9BBxInEAK2sMOasQpzAuT5/rPYfk6p15hb9Or1qVq9vgBduqR1y9N6cWtv7xpovkGdopweAzpshuFKbWJinpl3e5c0Go11VHCu124blwaktQ4Asx0Ege622zdE5IKZEJX8jvFvaKGUBhRlwS68ex6/5ID5CqhfaDNQ8PkBLZRSgbABmsiG5x5XoiubQTB70IsvIn/jbr92GKA4oS3mVdMYMk+ZY/RXoYUyDBAK0Tcm7lg6h2fKS0foKbWDa6EMA1RUoWy8MOz1zc5b0JwOljWVmsZArvKevQrh/TSNo0fylwjvtuR8hB/CJ+Ycvn3mC1rWOs9SmQAImBMmuok3d/KXCHs+Dcr82JzD4kw8bLH+a+Fsk0wAm8OobTkgVurnqCBsuXJAFzudzwC6h+NCciirpE80d5QL6VLJAfHkZLfm++9xXEgOZZX0ff9DlCtFOezlgA7NJ3cdA7lqvw8AAP//GtTGIAAAAAZJREFUAwDviXlYTdcBdgAAAABJRU5ErkJggg==" /></a>
+                        </div>
+                    </div>
+
+
+                    <div class="col-md-2 mb-4">
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-white text-decoration-none">About us</a></li>
+                            <li><a href="#" class="text-white text-decoration-none">Shop</a></li>
+                            <li><a href="#" class="text-white text-decoration-none">Our Product</a></li>
+                            <li><a href="#" class="text-white text-decoration-none">Contact us</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-md-2 mb-4">
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-white text-decoration-none">Support</a></li>
+                            <li><a href="#" class="text-white text-decoration-none">Knowledge base</a></li>
+                            <li><a href="#" class="text-white text-decoration-none">Live chat</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-md-2 mb-4 ">
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-white text-decoration-none">Jobs</a></li>
+                            <li><a href="#" class="text-white text-decoration-none">Our team</a></li>
+                            <li><a href="#" class="text-white text-decoration-none">Leadership</a></li>
+                        </ul>
+                    </div>
+
+
+                    <div class="col-md-2 mb-2 p-4">
+                        <ul class="list-unstyled">
+                            <div class="d-flex flex-column justify-content-end">
+                                <li><a href="#" class="text-white text-decoration-none">Privacy Policy</a></li>
+                                <li><a href="#" class="text-white text-decoration-none">Terms & Conditions</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <hr class="border-secondary">
+                <div class="row">
+                    <div class="col-12 ">
+                        <p class="text-white mb-2">&copy; 2024 by Luxe. All rights reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </section>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+</body>
+
+</html>
